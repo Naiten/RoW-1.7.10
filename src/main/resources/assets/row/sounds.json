@@ -1,0 +1,44 @@
+{
+	"firebox_idle"				: {"category": "master", "sounds": [{"name": "stock/loco_steam/firebox_idle","stream": false}]},
+	"brake_steam"      			: {"category": "master", "sounds": [{"name": "stock/loco_steam/brake_steam","stream": false}]},
+	"brake_cart"   				: {"category": "master", "sounds": [{"name": "stock/brake_cart","stream": false}]},
+	"shot_howitzer"     		: {"category": "master", "sounds": [{"name": "shot_howitzer","stream": false}]},
+	"shot_mg"     				: {"category": "master", "sounds": [{"name": "shot_mg","stream": false}]},
+	"coupler_break"     		: {"category": "master", "sounds": [{"name": "stock/coupler_break","stream": false}]},
+
+	"whistle_yer"				: {"category": "master", "sounds": [{"name": "stock/whistles/whistle_yer","stream": false}]},
+	"whistle_cher"     			: {"category": "master", "sounds": [{"name": "stock/whistles/whistle_cher","stream": false}]},
+	"whistle_ov"      			: {"category": "master", "sounds": [{"name": "stock/whistles/whistle_ov","stream": false}]},
+	"horn_ssw"      			: {"category": "master", "sounds": [{"name": "stock/whistles/horn_ssw","stream": false}]},
+	
+	"reverser_positional_click"	: {"category": "master", "sounds": [{"name": "stock/controls/reverser_positional_click","stream": false}]},
+	"regulator_positional_click": {"category": "master", "sounds": [{"name": "stock/controls/regulator_positional_click","stream": false}]},
+	"brake_pneumatic_apply"	    : {"category": "master", "sounds": [{"name": "stock/controls/brake_pneumatic_apply","stream": false}]},
+	"brake_pneumatic_release"   : {"category": "master", "sounds": [{"name": "stock/controls/brake_pneumatic_release","stream": false}]},
+	"locked_control"   			: {"category": "master", "sounds": [{"name": "stock/controls/locked_control","stream": false}]},
+	"door_open"   				: {"category": "master", "sounds": [{"name": "stock/controls/door_open","stream": false}]},
+	"door_close"   				: {"category": "master", "sounds": [{"name": "stock/controls/door_close","stream": false}]},
+
+	"stock_skirr"   			: {"category": "master", "sounds": [{"name": "stock/stock_skirr","stream": false}]},
+    "stock_roll"   			    : {"category": "master", "sounds": [{"name": "stock/stock_roll","stream": false}]},
+    "wheelset_knock"   			: {"category": "master",
+		"sounds": [
+			{"name": "stock/track/wheelset_knock1","stream": false},
+			{"name": "stock/track/wheelset_knock2","stream": false},
+			{"name": "stock/track/wheelset_knock3","stream": false},
+			{"name": "stock/track/wheelset_knock4","stream": false}]},
+	"track_placing"   			: {"category": "master",
+		"sounds": [
+			{"name": "stock/track/track_placing1","stream": false},
+			{"name": "stock/track/track_placing2","stream": false}]},
+
+    "ssw_motor"   			    : {"category": "master", "sounds": [{"name": "stock/ssw_motor","stream": false}]},
+	"compressor"   			    : {"category": "master", "sounds": [{"name": "stock/compressor","stream": false}]},
+
+    "piston_cher"     			: {"category": "master", "sounds": [{"name": "stock/pistons/piston_cher","stream": false}]},
+	"piston_yer"       			: {"category": "master", "sounds": [{"name": "stock/pistons/piston_yer","stream": false}]},
+	"piston_ov_i"     			: {"category": "master", "sounds": [{"name": "stock/pistons/piston_ov_i","stream": false}]},
+	"piston_ov_o"      			: {"category": "master", "sounds": [{"name": "stock/pistons/piston_ov_o","stream": false}]},
+	
+	"switchmotor"      			: {"category": "master", "sounds": [{"name": "switchmotor","stream": false}]}
+}
